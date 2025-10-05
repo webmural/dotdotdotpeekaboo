@@ -1,0 +1,17 @@
+:root {
+  background-color: rgb(88, 55, 188);
+  background-image: radial-gradient(darkviolet, darkorchid, darkviolet);
+  background-image: conic-gradient(darkviolet, darkorchid, darkviolet);
+  background: rgb(88, 55, 188);
+  color: seashell;
+}
+
+:any-link {
+  color: inherit;
+  background-color: rgba(216, 108, 216, 22%);
+}
+
+::selection {
+  background: indigo;
+  color: #fab;
+}
